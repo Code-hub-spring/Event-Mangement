@@ -1,0 +1,22 @@
+.simplebar-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+.sidebar-header {
+  .nav-link {
+    color: var(--cui-dark-nav-link-color);
+    &:hover {
+      color: var(--cui-dark-nav-link-hover-color);
+    }
+  }
+}
+
+/* Override the background color for the sidebar */
+/* Apply a grey gradient to the sidebar */
+.sidebar.sidebar-dark.sidebar-fixed.border-end {
+  background: linear-gradient(to bottom, #c0c4c9, #adb0b3) !important; /* Light grey to darker grey */
+}
+.container-fluid.px-4 {
+  background: linear-gradient(to bottom, #767779, #c0c4c9) !important;
+}
